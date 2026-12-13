@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fretabus.com.br</title>
+    <!-- Estilos da página -->
+    <link rel="stylesheet" href="Home.css">
+</head>
+<body>
+    <header>
+        <!--Informações do cabeçalho-->
+        <h1>FRETABUS</h1>
+        <h2>conectando caminhos, formando futuros</h2>
+        <!-- Links com aparência de botão (funcionam sem JavaScript) -->
+        <a class="botao" href="#contato">Entrar em contato</a>
+        <a class="botao" href="Cadastro.html">Cadastrar-se</a>
+        <a class="botao" href="AreaAluno.html">Área do associado</a>
+    </header>
+    <br>
+    <!--Sobre a associação-->
+    <main>
+        <h3>Sobre a associação</h3>
+        <p>A <abbr title="Fretado Busão">FRETABUS</abbr> é uma associação
+            sem fins lucrativos que oferece transporte aos universitários residentes
+            no município de Bertioga, com destino às cidades de Guarujá,Mogi das Cruzes e Santos.
+            As rotas são disponibilizadas no período noturno, com exceção de Santos,
+            que também conta com transporte no período matutino.
+        </p>
+
+    <!--Empresas parceiras-->
+        <section>
+          <h3>Empresas parceiras</h3>
+            <p>Empresas que confiam no nosso transporte. Todos os veículos passam por revisão mensal com a Mecânica Macaco Velho. A rota é monitorada por sistema de rastreamento da Segurança+.</p>
+        </section>
+        <!--Missão, visão e valores-->
+    <section>
+      <table border="1"> <!--o atributo border adiciona bordas/corpo as tabelas-->
+        <thead> <!--cabeçalho da tabela-->
+          <tr>
+            <th>Missão</th>
+            <th>Visão</th>
+            <th>Valores</th>
+          </tr>
+        </thead>
+        <tbody> <!--Corpo da tabela-->
+          <tr>
+            <!--missão-->
+          <th>Promover o transporte regular de estudantes
+            dos níveis Técnico e Superior residentes em Bertioga,
+            assegurando acesso contínuo à educação.</th>
+            <!--visão-->
+          <th>Oferecer apoio logístico no deslocamento de estudantes
+            que desejam iniciar sua trajetória acadêmica em municípios
+            como Guarujá, Santos e Mogi das Cruzes.</th>
+            <!--valores-->
+          <th>Atuar com responsabilidade social, reafirmando nosso compromisso
+            com a educação ao viabilizar o
+            transporte fretado e contribuir
+            para a permanência dos estudantes em seus cursos.</th>
+          </tr>
+          </tbody>
+      </table>
+    </section>
+    <br>
+    
+    <!--Informações de contato (id usado pelo botão "Entrar em contato")-->
+    <section id="contato">
+      <form>
+        <fieldset>
+          <legend>Informações de contato</legend>
+            <label for="name">Nome</label>
+              <input type="text" id="name" name="name" required><br>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required><br>
+              <label for="comments">Deixe sua mensagem abaixo</label><br>
+              <textarea id="comments" name="comments" rows="4" cols="50"
+              placeholder="Digite seu texto aqui..." required></textarea><br>
+              <button>Enviar</button>
+        </fieldset>
+      </form>
+    </section>
+    </main>
+    <br>
+    <footer>
+        <p>&copy; 2025 FRETABUS. Todos os direitos reservados.</p>
+        <p><a href= "Termos.html" target="_blank">Termos de uso</a>
+          e <a href="PoliticaPrivacidade.html" target="_blank">política de privacidade</a></p>
+    </footer>
+</body>
+</html>

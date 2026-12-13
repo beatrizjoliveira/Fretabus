@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F9F9F9;
+  color: #333333;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 400;
+  padding: 20px;
+}
+
+header {
+  padding: 20px;
+  background-color: #1E3A8A;
+  color: #F9F9F9;
+  text-align: center;
+  border-radius: 10px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header h2 {
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+/* Links do cabeçalho com aparência de botão
+   (mesma fonte/tamanho do <button> que existia antes) */
+header .botao {
+  display: inline-block;
+  font: bold 13.3333px Arial, sans-serif;
+  background-color: #AAFF00;
+  color: #1E3A8A;
+  text-decoration: none;
+  border-radius: 5px;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+main {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+main p {
+  text-align: justify;
+}
+
+h3 {
+  margin-top: 40px;
+  margin-bottom: 10px; 
+  color: #1E3A8A;
+}
+
+section p {
+  margin-top: 5px; 
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: white;
+  text-align: justify;
+  border: 1px solid #1E3A8A;
+}
+
+thead th {
+  color: #1E3A8A;
+  text-align: center;
+  padding: 1rem;
+}
+
+tbody th {
+  text-align: justify;
+  padding: 1rem;
+}
+
+fieldset {
+  border: 1px solid #1E3A8A;
+  border-radius: 5px;
+  padding: 2rem;
+}
+
+legend {
+  font-weight: bold;
+  color: #1E3A8A;
+  padding: 0 0.5rem;
+}
+
+input[type="email"],
+input[type="text"],
+textarea {
+  width: 100%; /* ocupar toda a largura do container */
+  max-width: 600px;
+  padding: 0.6rem;
+  border: 1px solid #1E3A8A;
+  outline: none;
+  border-radius: 5px;
+  background-color: transparent;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+footer {
+  background-color: #1E3A8A;
+  color: #F9F9F9;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+fieldset button {
+  background-color: #AAFF00;
+  color: #1E3A8A;
+  font-weight: bold;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer a {
+  text-decoration: none;
+  color: #4CAF50;
+}
+
+/* Celular: menos espaço interno e botões do topo com folga ao quebrar linha */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header .botao {
+    margin-bottom: 0.5rem;
+  }
+
+  main {
+    padding: 1rem;
+  }
+
+  fieldset {
+    padding: 1rem;
+  }
+
+  thead th,
+  tbody th {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+  }
+}

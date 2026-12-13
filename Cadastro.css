@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== HEADER ====== */
+header {
+  padding: 20px;
+  width: 65%; /* largura da caixa */
+  background-color: #1E3A8A;
+  color: #F9F9F9;
+  text-align: center;
+  border-radius: 10px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #AAFF00;
+}
+
+/* ====== BODY ====== */
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #F9F9F9;
+  color: #333333;
+  font-weight: 400;
+  padding: 5px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 1rem;
+}
+
+/* ====== FORM ====== */
+main form {
+  max-width: 1200px;   /* largura máxima do form */
+  width: 100%;
+  background: white;
+  padding: 5rem;       /* espaçamento interno grande */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== FIELDSETS ====== */
+fieldset {
+  width: 100%;
+  border: 1px solid #1E3A8A; 
+  border-radius: 10px;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+fieldset h3 {
+  margin-top: 15px;
+  margin-bottom: 10px; 
+  color: #1E3A8A;
+  font-size: 1.5rem;
+}
+
+fieldset label {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* ====== INPUTS, SELECTS E TEXTAREAS ====== */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 1rem;        /* altura maior */
+  font-size: 1.1rem;    /* texto maior */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Botões de upload de arquivo */
+input[type="file"] {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Radios e checkboxes maiores */
+fieldset input[type="radio"],
+fieldset input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+/* Grupos de opções (gênero e termos) lado a lado */
+fieldset .opcoes {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #1E3A8A; /* cor azul personalizada */
+  margin-right: 10px;
+}
+
+
+/* ====== BOTÃO ====== */
+button {
+  cursor: pointer;
+  background-color: #AAFF00;
+  color: #1E3A8A;
+  border: none;
+  border-radius: 8px;
+  padding: 1rem;        /* altura proporcional */
+  font-weight: bold;
+  font-size: 1.2rem;
+  width: 100%;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  width: 65%;
+  background-color: #1E3A8A;
+  color: #F9F9F9;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* ====== CELULAR ====== */
+@media (max-width: 600px) {
+  header,
+  footer {
+    width: 100%;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  main form {
+    padding: 1rem;      /* 5rem é grande demais em tela pequena */
+  }
+
+  fieldset {
+    padding: 1rem;
+  }
+
+  fieldset .opcoes {
+    flex-wrap: wrap;
+  }
+}

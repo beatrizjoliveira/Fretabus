@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F9F9F9;
+  color: #333333;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 400;
+  padding: 20px;
+}
+
+header {
+  padding: 20px;
+  background-color: #1E3A8A;
+  color: #F9F9F9;
+  text-align: center;
+  border-radius: 10px;
+}
+
+header p {
+  color: #aaff00;
+}
+
+h2 {
+  color: #1E3A8A;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+main {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+main p {
+  text-align: justify;
+}
+
+/* Espaço entre os itens das listas (antes feito com <br> dentro do <ul>) */
+main li + li {
+  margin-top: 1.15rem;
+}
+
+footer {
+  background-color: #1E3A8A;
+  color: #F9F9F9;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #aaff00;
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
